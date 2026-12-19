@@ -14,5 +14,5 @@ def angle_between_3d(v: list, w: list) -> float:
         return float("nan")
 
     cos_theta = np.dot(v, w) / (norm_v * norm_w)
-    cos_theta = np.clip(cos_theta, -1.0, 1.0)
+    # cos_theta = np.clip(cos_theta, -1.0, 1.0)
     return float(np.arccos(cos_theta))
